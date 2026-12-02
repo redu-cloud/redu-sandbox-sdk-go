@@ -1,0 +1,4 @@
+# go test and coverage output
+*.test
+*.out
+coverage.*
